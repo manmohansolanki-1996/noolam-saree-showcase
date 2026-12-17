@@ -1,0 +1,205 @@
+{
+  "women": {
+    "hero": {
+      "garment": "a real Indian woman customer in a rich maroon-and-gold Kanchipuram silk saree being shown fabric by a store attendant, beside tall walnut shelving stacked with folded colourful silk sarees",
+      "setting": "a grand heritage Kanchipuram silk showroom with warm brass chandeliers, carved wooden pillars and a long symmetrical hall",
+      "mood": "divine, warm, celebratory, timeless"
+    },
+    "archive": [
+      { "slug": "wedding-edit", "title": "Wedding Edit", "garment": "a bride in a deep red and gold heavy silk Kanchipuram wedding saree with temple jewellery", "setting": "an ornate heritage palace interior" },
+      { "slug": "kanchipuram-icons", "title": "Kanchipuram Icons", "garment": "a woman in a classic contrast-border green and pink Kanchipuram silk saree", "setting": "a carved wooden heritage home interior" },
+      { "slug": "banarasi-heirlooms", "title": "Banarasi Heirlooms", "garment": "two women in richly brocaded purple and gold Banarasi silk sarees", "setting": "a warm sunlit heritage haveli room" },
+      { "slug": "festive-radiance", "title": "Festive Radiance", "garment": "a woman in a bright marigold-orange silk saree with a gold zari border", "setting": "a sunlit garden courtyard" },
+      { "slug": "zari-signatures", "title": "Zari Signatures", "garment": "a woman in a deep emerald green silk saree with an intricate silver-gold zari pallu and temple jewellery", "setting": "dramatic warm portrait lighting against a dark heritage wall" },
+      { "slug": "bridal-elan", "title": "Bridal Élan", "garment": "a group of women in coordinated olive-green and red silk sarees adjusting bridal jewellery together", "setting": "a joyful sunlit bridal getting-ready room" }
+    ],
+    "studio": [
+      { "slug": "look-ivory-elephant", "title": "Ivory Elephant", "price": 48500, "garment": "an ivory and gold zari Kanchipuram silk saree with a contrast maroon silk blouse", "accessories": ["Kanchipuram Silk Saree", "Maroon Silk Blouse", "Temple Choker", "Gold Jhumkas", "Ottiyanam Waist Belt", "Gold Bangles Set"] },
+      { "slug": "look-emerald-court", "title": "Emerald Court", "price": 52300, "garment": "an emerald green silk saree with a gold temple border and a contrast pink silk blouse", "accessories": ["Kanchipuram Silk Saree", "Pink Silk Blouse", "Temple Necklace", "Gold Jhumkas", "Ottiyanam Waist Belt", "Gold Bangles Set"] },
+      { "slug": "look-rani-pink", "title": "Rani Pink", "price": 39900, "garment": "a rani pink silk saree with a wide gold zari border", "accessories": ["Silk Saree", "Gold Blouse", "Choker", "Jhumkas", "Bangles Set"] },
+      { "slug": "look-mustard-bloom", "title": "Mustard Bloom", "price": 36500, "garment": "a mustard yellow silk saree with a maroon temple border", "accessories": ["Silk Saree", "Maroon Blouse", "Temple Choker", "Jhumkas", "Bangles Set"] },
+      { "slug": "look-midnight-bridal", "title": "Midnight Bridal", "price": 68900, "garment": "a deep maroon and gold bridal silk saree with heavy zari work", "accessories": ["Bridal Silk Saree", "Zari Blouse", "Bridal Necklace Set", "Jhumkas", "Ottiyanam Waist Belt", "Bangles Set"] },
+      { "slug": "look-sunset-vermilion", "title": "Sunset Vermilion", "price": 44200, "garment": "a vermilion orange silk saree with a contrasting green zari pallu", "accessories": ["Silk Saree", "Green Blouse", "Choker", "Jhumkas", "Bangles Set"] }
+    ],
+    "fanCards": [
+      { "slug": "palace-check", "title": "Palace Check", "price": 29800, "colorHex": "#6B2A3D", "garment": "a purple and gold checked silk saree" },
+      { "slug": "bengal-garden", "title": "Bengal Garden", "price": 24600, "colorHex": "#C6A15B", "garment": "an ivory silk saree with delicate floral Bengal-style motifs" },
+      { "slug": "kanchi-rani", "title": "Kanchi Rani", "price": 32400, "colorHex": "#8D1830", "garment": "a deep pink and green Kanchipuram silk saree with a wide gold border" },
+      { "slug": "temple-bloom", "title": "Temple Bloom", "price": 27900, "colorHex": "#4A2A20", "garment": "a yellow and green silk saree with a temple border" },
+      { "slug": "lotus-gold", "title": "Lotus Gold", "price": 41800, "colorHex": "#C6A15B", "garment": "a golden-yellow silk saree with a maroon pallu" },
+      { "slug": "evening-vermilion", "title": "Evening Vermilion", "price": 18600, "colorHex": "#64172B", "garment": "a vermilion red silk saree with a black and gold border" }
+    ],
+    "rail": [
+      { "slug": "rail-checked-gold", "name": "Noolam Palace Checked Silk", "type": "Checked Saree", "price": 21900, "garment": "a yellow and magenta checked silk saree" },
+      { "slug": "rail-blue-zari", "name": "Noolam Indigo Zari Silk", "type": "Silk Saree", "price": 26800, "garment": "a deep blue silk saree with a gold zari border" },
+      { "slug": "rail-ivory-booti", "name": "Noolam Ivory Booti Silk", "type": "Silk Saree", "price": 23400, "garment": "an ivory silk saree with small gold booti motifs" },
+      { "slug": "rail-tricolor-check", "name": "Noolam Tricolour Check Silk", "type": "Checked Saree", "price": 19800, "garment": "a multicolour checked silk saree with an orange temple border" },
+      { "slug": "rail-magenta-brocade", "name": "Noolam Magenta Brocade", "type": "Zari & Brocade", "price": 31200, "garment": "a magenta and gold brocade silk saree" },
+      { "slug": "rail-temple-gold", "name": "Noolam Temple Gold Brocade", "type": "Zari & Brocade", "price": 32000, "garment": "a rich gold brocade silk saree with a temple motif border" },
+      { "slug": "rail-half-saree-green", "name": "Noolam Jade Half Saree", "type": "Half Saree", "price": 14500, "garment": "a jade green half saree with a gold border" },
+      { "slug": "rail-blouse-maroon", "name": "Noolam Maroon Zari Blouse", "type": "Blouse", "price": 4800, "garment": "a maroon silk blouse with gold zari sleeve detailing" }
+    ],
+    "museLifestyle": [
+      { "slug": "muse-1", "garment": "a woman adjusting her silk saree pallu in soft morning light" },
+      { "slug": "muse-2", "garment": "a close-up of hands draping a silk saree pleat" },
+      { "slug": "muse-3", "garment": "a woman walking through a heritage courtyard in a flowing silk saree" },
+      { "slug": "muse-4", "garment": "a detail shot of a gold zari saree border and temple jewellery" },
+      { "slug": "muse-5", "garment": "a woman laughing with her silk saree dupatta caught in the breeze" },
+      { "slug": "muse-6", "garment": "a woman seated gracefully on a carved wooden bench in a silk saree" }
+    ],
+    "reels": [
+      { "slug": "reel-1", "title": "The Temple Walk", "duration": "0:18", "location": "Kanchipuram", "garment": "a woman walking gracefully through a temple corridor in a red and gold silk saree" },
+      { "slug": "reel-2", "title": "Morning Drape", "duration": "0:22", "location": "Chennai", "garment": "a close-up of a woman draping a silk saree in soft window light" },
+      { "slug": "reel-3", "title": "The Zari Border", "duration": "0:15", "location": "Kanchipuram", "garment": "a macro detail of gold zari weaving on a silk saree border" },
+      { "slug": "reel-4", "title": "Festive Twirl", "duration": "0:20", "location": "Mysuru", "garment": "a woman twirling joyfully in a flowing orange silk saree in a garden" },
+      { "slug": "reel-5", "title": "The Bridal Entrance", "duration": "0:25", "location": "Madurai", "garment": "a bride walking into a wedding hall in a heavy red silk bridal saree" }
+    ],
+    "occasion": [
+      { "slug": "bridal-1", "name": "Noolam Crimson Vow", "price": 72400, "fabricNote": "Pure zari silk, hand-finished pallu", "garment": "a bride in a deep crimson and gold heavy zari bridal silk saree with temple jewellery" },
+      { "slug": "bridal-2", "name": "Noolam Maroon Muhurtham", "price": 68900, "fabricNote": "Zari-bordered silk, contrast blouse", "garment": "a bride in a maroon silk saree with an elaborate gold temple border" },
+      { "slug": "bridal-3", "name": "Noolam Golden Vow", "price": 81200, "fabricNote": "All-over gold zari weave", "garment": "a bride in an all-gold zari silk saree" },
+      { "slug": "bridal-4", "name": "Noolam Emerald Ceremony", "price": 64500, "fabricNote": "Silk with silver-gold zari pallu", "garment": "a bride in a deep emerald bridal silk saree with a heavy pallu" },
+      { "slug": "bridal-5", "name": "Noolam Rosewood Bride", "price": 59900, "fabricNote": "Soft silk, temple border", "garment": "a bride in a dusty rose and gold silk saree" }
+    ]
+  },
+  "men": {
+    "hero": {
+      "garment": "a man in a tailored maroon bandhgala jacket standing near garment rails of folded kurtas and sherwanis",
+      "setting": "a regal heritage menswear atelier with dark teak panelling, carved screens and brass fixtures",
+      "mood": "composed, masculine, refined, confident"
+    },
+    "archive": [
+      { "slug": "wedding-guest", "title": "The Wedding Guest", "garment": "a man in a sage-green bandhgala jacket with gold buttons", "setting": "an elegant wedding venue archway" },
+      { "slug": "royal-sherwanis", "title": "Royal Sherwanis", "garment": "a man in a deep maroon silk sherwani with gold embroidery", "setting": "a regal palace courtyard" },
+      { "slug": "kurta-edit", "title": "The Kurta Edit", "garment": "a man in a crisp ivory silk kurta set with a Nehru collar", "setting": "a minimalist heritage courtyard" },
+      { "slug": "bandhgala-stories", "title": "Bandhgala Stories", "garment": "a man in a navy and gold bandhgala jacket", "setting": "a carved sandstone archway" },
+      { "slug": "dhoti-veshti", "title": "Dhoti & Veshti", "garment": "a man in a traditional cream silk dhoti and matching angavastram", "setting": "a temple-adjacent heritage setting" },
+      { "slug": "festive-classics", "title": "Festive Classics", "garment": "a man in a mustard kurta with a contrast embroidered Nehru jacket", "setting": "a warm festive courtyard with string lights" }
+    ],
+    "studio": [
+      { "slug": "look-ivory-achkan-set", "title": "The Ivory Achkan", "price": 18900, "garment": "an ivory silk achkan-style sherwani with gold buttons", "accessories": ["Achkan Sherwani", "Churidar", "Pocket Square", "Mojari"] },
+      { "slug": "look-midnight-bandhgala-set", "title": "Midnight Bandhgala", "price": 21500, "garment": "a midnight blue bandhgala jacket with a gold Nehru collar", "accessories": ["Bandhgala Jacket", "Trouser", "Brooch", "Mojari"] },
+      { "slug": "look-royal-maroon-set", "title": "Royal Maroon", "price": 24900, "garment": "a royal maroon silk sherwani with intricate gold embroidery", "accessories": ["Sherwani", "Churidar", "Stole", "Safa", "Mojari"] },
+      { "slug": "look-sandstone-kurta-set", "title": "Sandstone Kurta", "price": 8900, "garment": "a sandstone-beige silk kurta set with subtle gold thread work", "accessories": ["Kurta", "Churidar", "Pocket Square"] },
+      { "slug": "look-emerald-celebration-set", "title": "Emerald Celebration", "price": 15400, "garment": "an emerald green bandhgala jacket with gold buttons", "accessories": ["Bandhgala Jacket", "Trouser", "Brooch", "Mojari"] },
+      { "slug": "look-heritage-stripe-set", "title": "Heritage Stripe", "price": 7600, "garment": "a striped cream and maroon silk kurta set", "accessories": ["Kurta", "Churidar", "Stole"] }
+    ],
+    "fanCards": [
+      { "slug": "the-ivory-achkan", "title": "The Ivory Achkan", "price": 18900, "colorHex": "#E6D3A2", "garment": "an ivory silk achkan sherwani" },
+      { "slug": "midnight-bandhgala", "title": "Midnight Bandhgala", "price": 21500, "colorHex": "#1C1B19", "garment": "a midnight navy bandhgala jacket with gold buttons" },
+      { "slug": "royal-maroon", "title": "Royal Maroon", "price": 24900, "colorHex": "#8D1830", "garment": "a royal maroon silk sherwani with gold embroidery" },
+      { "slug": "sandstone-kurta", "title": "Sandstone Kurta", "price": 8900, "colorHex": "#C6A15B", "garment": "a sandstone beige silk kurta set" },
+      { "slug": "emerald-celebration", "title": "Emerald Celebration", "price": 15400, "colorHex": "#16543B", "garment": "an emerald green bandhgala jacket" },
+      { "slug": "heritage-stripe", "title": "Heritage Stripe", "price": 7600, "colorHex": "#4A2A20", "garment": "a striped cream and maroon kurta set" }
+    ],
+    "rail": [
+      { "slug": "rail-ivory-kurta", "name": "Noolam Ivory Silk Kurta", "type": "Kurta", "price": 5400, "garment": "an ivory silk kurta" },
+      { "slug": "rail-navy-kurta-set", "name": "Noolam Navy Kurta Set", "type": "Kurta Set", "price": 8200, "garment": "a navy silk kurta and churidar set with a subtle gold print" },
+      { "slug": "rail-maroon-sherwani", "name": "Noolam Maroon Sherwani", "type": "Sherwani", "price": 24500, "garment": "a maroon silk sherwani with gold embroidery" },
+      { "slug": "rail-emerald-bandhgala", "name": "Noolam Emerald Bandhgala", "type": "Bandhgala", "price": 19800, "garment": "an emerald bandhgala jacket with gold buttons" },
+      { "slug": "rail-olive-nehru-jacket", "name": "Noolam Olive Nehru Jacket", "type": "Jacket", "price": 9600, "garment": "an olive green Nehru jacket with gold trim" },
+      { "slug": "rail-cream-dhoti-set", "name": "Noolam Cream Dhoti & Angavastram", "type": "Dhoti & Veshti", "price": 6800, "garment": "a cream silk dhoti with a matching angavastram" },
+      { "slug": "rail-gold-stole", "name": "Noolam Gold Zari Stole", "type": "Accessories", "price": 2800, "garment": "a gold zari-bordered silk stole, flat lay" },
+      { "slug": "rail-mojari", "name": "Noolam Maroon Mojari", "type": "Accessories", "price": 3200, "garment": "a pair of maroon and gold embroidered traditional mojari shoes" }
+    ],
+    "museLifestyle": [
+      { "slug": "muse-1", "garment": "a man adjusting his bandhgala jacket cuff in warm light" },
+      { "slug": "muse-2", "garment": "a close-up of gold embroidery detail on a sherwani collar" },
+      { "slug": "muse-3", "garment": "a man walking confidently through a sandstone archway in a sherwani" },
+      { "slug": "muse-4", "garment": "a man tying a traditional safa turban" },
+      { "slug": "muse-5", "garment": "two men laughing together in festive kurtas at a celebration" },
+      { "slug": "muse-6", "garment": "a detail shot of a mojari shoe beside a dhoti hem" }
+    ],
+    "reels": [
+      { "slug": "reel-1", "title": "The Wedding Arrival", "duration": "0:20", "location": "Udaipur", "garment": "a groom arriving at a wedding venue in a maroon silk sherwani" },
+      { "slug": "reel-2", "title": "The Art of the Achkan", "duration": "0:16", "location": "Jodhpur", "garment": "a close-up of an achkan sherwani's gold button detailing" },
+      { "slug": "reel-3", "title": "A Modern Kurta", "duration": "0:14", "location": "Mumbai", "garment": "a man in a contemporary ivory kurta walking through a modern courtyard" },
+      { "slug": "reel-4", "title": "Festive Afterglow", "duration": "0:19", "location": "Jaipur", "garment": "men celebrating together at dusk in festive kurtas with string lights" },
+      { "slug": "reel-5", "title": "The Traditional Draping", "duration": "0:23", "location": "Madurai", "garment": "a man being draped in a traditional dhoti by an elder" }
+    ],
+    "occasion": [
+      { "slug": "wedding-1", "name": "Noolam Crimson Groom", "price": 42900, "fabricNote": "Silk sherwani, hand-finished zari", "garment": "a groom in a deep crimson silk sherwani with gold embroidery" },
+      { "slug": "wedding-2", "name": "Noolam Ivory Baraat", "price": 38500, "fabricNote": "Silk achkan, gold button detail", "garment": "a groom in an ivory silk achkan sherwani" },
+      { "slug": "wedding-3", "name": "Noolam Royal Bandhgala", "price": 29800, "fabricNote": "Silk bandhgala, Nehru collar", "garment": "a groom in a deep blue bandhgala jacket with gold trim" },
+      { "slug": "wedding-4", "name": "Noolam Sandalwood Sherwani", "price": 35200, "fabricNote": "Silk sherwani, subtle gold thread", "garment": "a groom in a sandalwood-beige silk sherwani" },
+      { "slug": "wedding-5", "name": "Noolam Emerald Vow", "price": 33400, "fabricNote": "Silk bandhgala, gold buttons", "garment": "a groom in an emerald green bandhgala jacket" }
+    ]
+  },
+  "kids": {
+    "hero": {
+      "garment": "a joyful group of children in festive ethnic wear playing together",
+      "setting": "a warm Indian haveli courtyard decorated with marigold garlands and soft fairy lights",
+      "mood": "joyful, warm, celebratory, age-appropriate, natural"
+    },
+    "archive": [
+      { "slug": "little-wedding-guest", "title": "Little Wedding Guest", "garment": "a young girl in a pink and gold lehenga choli", "setting": "a decorated wedding mandap" },
+      { "slug": "festive-twirls", "title": "Festive Twirls", "garment": "a young girl twirling in a yellow and orange lehenga", "setting": "a sunlit courtyard" },
+      { "slug": "tiny-royals", "title": "Tiny Royals", "garment": "a young boy in a cream and gold sherwani with a small turban", "setting": "a palace courtyard" },
+      { "slug": "first-celebrations", "title": "First Celebrations", "garment": "a toddler in a soft pastel festive outfit", "setting": "a decorated home celebration" },
+      { "slug": "sibling-stories", "title": "Sibling Stories", "garment": "a brother and sister in coordinated maroon and gold festive outfits", "setting": "a warm haveli doorway" },
+      { "slug": "family-occasions", "title": "Family Occasions", "garment": "two children in festive ethnic wear surrounded by marigold decorations", "setting": "a sunlit courtyard celebration" }
+    ],
+    "studio": [
+      { "slug": "look-marigold-twirl", "title": "Marigold Twirl", "price": 4200, "garment": "a girl's marigold yellow lehenga choli with a gold border", "accessories": ["Lehenga Choli", "Dupatta", "Hair Accessory", "Footwear"] },
+      { "slug": "look-little-maharaja-set", "title": "Little Maharaja", "price": 5400, "garment": "a boy's cream and gold sherwani set with a small safa", "accessories": ["Sherwani Set", "Churidar", "Safa", "Footwear"] },
+      { "slug": "look-rose-garden-set", "title": "Rose Garden", "price": 3800, "garment": "a girl's dusty rose anarkali with gold embroidery", "accessories": ["Anarkali Dress", "Dupatta", "Hair Accessory", "Footwear"] },
+      { "slug": "look-moonlight-blue-set", "title": "Moonlight Blue", "price": 3600, "garment": "a boy's royal blue kurta pajama with gold trim", "accessories": ["Kurta Set", "Footwear"] },
+      { "slug": "look-tiny-twirls-set", "title": "Tiny Twirls", "price": 3200, "garment": "a toddler girl's pastel pink festive frock with a dupatta", "accessories": ["Festive Frock", "Dupatta", "Footwear"] },
+      { "slug": "look-festive-ivory-set", "title": "Festive Ivory", "price": 4500, "garment": "a girl's ivory and gold lehenga choli", "accessories": ["Lehenga Choli", "Dupatta", "Hair Accessory", "Footwear"] }
+    ],
+    "fanCards": [
+      { "slug": "marigold-morning", "title": "Marigold Morning", "price": 4200, "colorHex": "#E8A33D", "garment": "a girl's marigold yellow festive lehenga" },
+      { "slug": "little-maharaja", "title": "Little Maharaja", "price": 5400, "colorHex": "#4A2A20", "garment": "a boy's cream and gold sherwani with a small turban" },
+      { "slug": "rose-garden", "title": "Rose Garden", "price": 3800, "colorHex": "#C98BA0", "garment": "a girl's dusty rose anarkali" },
+      { "slug": "moonlight-blue", "title": "Moonlight Blue", "price": 3600, "colorHex": "#3E5C76", "garment": "a boy's royal blue kurta set" },
+      { "slug": "tiny-twirls", "title": "Tiny Twirls", "price": 3200, "colorHex": "#E6D3A2", "garment": "a toddler's pastel pink festive frock" },
+      { "slug": "festive-ivory", "title": "Festive Ivory", "price": 4500, "colorHex": "#F8F6F1", "garment": "a girl's ivory and gold lehenga choli" }
+    ],
+    "rail": [
+      { "slug": "rail-girls-lehenga-pink", "name": "Noolam Little Rose Lehenga", "type": "Girls", "price": 3800, "garment": "a girl's dusty rose lehenga choli with a gold border" },
+      { "slug": "rail-boys-kurta-set", "name": "Noolam Little Ivory Kurta Set", "type": "Boys", "price": 2600, "garment": "a boy's ivory kurta pajama set" },
+      { "slug": "rail-ethnic-set-yellow", "name": "Noolam Sunshine Ethnic Set", "type": "Ethnic Sets", "price": 3200, "garment": "a girl's yellow and green ethnic co-ord set" },
+      { "slug": "rail-dress-floral", "name": "Noolam Little Garden Dress", "type": "Dresses", "price": 2400, "garment": "a girl's soft floral festive dress with a dupatta" },
+      { "slug": "rail-kurta-set-blue", "name": "Noolam Little Sky Kurta Set", "type": "Kurta Sets", "price": 2800, "garment": "a boy's sky blue kurta set with gold trim" },
+      { "slug": "rail-wedding-wear-maroon", "name": "Noolam Little Wedding Set", "type": "Wedding Wear", "price": 5200, "garment": "a girl's maroon and gold wedding lehenga" },
+      { "slug": "rail-accessory-bangles", "name": "Noolam Little Gold Bangles", "type": "Accessories", "price": 900, "garment": "a small set of gold festive bangles for a child, flat lay" },
+      { "slug": "rail-accessory-safa", "name": "Noolam Little Safa", "type": "Accessories", "price": 1100, "garment": "a small festive safa turban for a boy, flat lay" }
+    ],
+    "museLifestyle": [
+      { "slug": "muse-1", "garment": "siblings laughing together in festive outfits in a courtyard" },
+      { "slug": "muse-2", "garment": "a close-up of a child's hands wearing small festive bangles" },
+      { "slug": "muse-3", "garment": "a girl twirling her lehenga skirt joyfully" },
+      { "slug": "muse-4", "garment": "a boy adjusting his small safa turban, smiling" },
+      { "slug": "muse-5", "garment": "children playing with marigold petals in a decorated courtyard" },
+      { "slug": "muse-6", "garment": "a warm family moment with children in festive wear at a celebration" }
+    ],
+    "reels": [
+      { "slug": "reel-1", "title": "The First Festival", "duration": "0:15", "location": "Jaipur", "garment": "a toddler girl experiencing her first festival in a pastel lehenga" },
+      { "slug": "reel-2", "title": "A Little Wedding Guest", "duration": "0:18", "location": "Udaipur", "garment": "a young girl walking into a wedding venue in a pink lehenga" },
+      { "slug": "reel-3", "title": "Sibling Celebration", "duration": "0:20", "location": "Jodhpur", "garment": "a brother and sister playing together in coordinated festive outfits" },
+      { "slug": "reel-4", "title": "Festive Family Portrait", "duration": "0:17", "location": "Jaipur", "garment": "a warm family portrait with children in festive ethnic wear" },
+      { "slug": "reel-5", "title": "The Joy of Twirling", "duration": "0:14", "location": "Mysuru", "garment": "a girl twirling joyfully in a yellow lehenga, skirt flaring" }
+    ],
+    "occasion": [
+      { "slug": "little-wedding-1", "name": "Noolam Little Rose Bridesmaid", "price": 5800, "fabricNote": "Silk lehenga, gold border", "garment": "a girl in a rose-gold festive lehenga for a wedding" },
+      { "slug": "little-wedding-2", "name": "Noolam Little Groom's Sherwani", "price": 6200, "fabricNote": "Silk sherwani, small safa included", "garment": "a boy in a cream and gold wedding sherwani with a small safa" },
+      { "slug": "little-wedding-3", "name": "Noolam Sibling Wedding Set", "price": 9800, "fabricNote": "Coordinated silk set for two", "garment": "a brother and sister in coordinated maroon and gold wedding outfits" },
+      { "slug": "little-wedding-4", "name": "Noolam Little Golden Anarkali", "price": 5200, "fabricNote": "Silk anarkali, gold embroidery", "garment": "a girl in a golden anarkali for a wedding celebration" },
+      { "slug": "little-wedding-5", "name": "Noolam Little Bandhgala Set", "price": 5600, "fabricNote": "Silk bandhgala with churidar", "garment": "a boy in a small maroon bandhgala jacket with a churidar" }
+    ]
+  },
+  "homepage": {
+    "familyEdit": {
+      "slug": "family-edit",
+      "garment": "a mother in an elegant silk saree, a father in a tailored bandhgala jacket, and two children in coordinated festive ethnic wear, standing together",
+      "setting": "a warm heritage courtyard decorated for a celebration, marigold garlands, soft fairy lights",
+      "mood": "together in tradition, coordinated family styling, editorial warmth"
+    },
+    "brandStory": {
+      "slug": "brand-story",
+      "garment": "close-up of artisan hands finishing a gold zari saree border on a loom",
+      "setting": "a warm textile workshop with wooden looms and stacked silk threads",
+      "mood": "craft, heritage, quiet focus, warm natural light"
+    }
+  }
+}
