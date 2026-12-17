@@ -97,8 +97,14 @@ const OCCASION_COLLECTION_NAME: Record<CategoryKey, string> = {
   kids: "The Little Wedding Collection",
 };
 
+// "studio" (Try the Look models) and "rail" (Rack garments) are background-removed transparent
+// cutouts so they float directly on the page, matching the reference design — every other
+// section stays a full photographic frame.
+const TRANSPARENT_CUTOUT_SECTIONS = new Set(["studio", "rail"]);
+
 function img(category: CategoryKey, section: string, slug: string) {
-  return `/generated/${category}/${section}/${slug}.jpg`;
+  const ext = TRANSPARENT_CUTOUT_SECTIONS.has(section) ? "png" : "jpg";
+  return `/generated/${category}/${section}/${slug}.${ext}`;
 }
 
 const FREE_SIZE_TYPES = new Set([
@@ -151,6 +157,7 @@ function railProduct(category: CategoryKey, item: RawRailItem): Product {
     sizes: inferSizes(category, item.type),
     tags: [item.type, "the-rack"],
     isFeatured: false,
+    isCutout: true,
   };
 }
 
@@ -205,6 +212,7 @@ function studioMainProduct(category: CategoryKey, item: RawStudioItem): Product 
     includedItems: item.accessories,
     tags: ["complete-look"],
     isFeatured: true,
+    isCutout: true,
   };
 }
 

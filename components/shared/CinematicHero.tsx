@@ -7,6 +7,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { Ticker } from "./Ticker";
+import { MagneticButton } from "./MagneticButton";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
@@ -94,12 +95,20 @@ export function CinematicHero({
           <p className="hero-support mt-5 max-w-lg text-base text-ivory/85 sm:text-lg">{support}</p>
 
           <div className="mt-8 flex flex-wrap gap-3">
-            <Link href={primaryCta.href} className="hero-cta flex items-center gap-2 rounded-full bg-maroon px-6 py-3 text-sm font-semibold text-ivory transition hover:bg-wine">
-              {primaryCta.label} <ArrowUpRight className="h-4 w-4" />
-            </Link>
-            <Link href={secondaryCta.href} className="hero-cta flex items-center gap-2 rounded-full bg-ivory px-6 py-3 text-sm font-semibold text-charcoal transition hover:bg-champagne">
-              {secondaryCta.label} <ArrowUpRight className="h-4 w-4" />
-            </Link>
+            <div className="hero-cta">
+              <MagneticButton className="inline-block">
+                <Link href={primaryCta.href} className="flex items-center gap-2 rounded-full bg-maroon px-6 py-3 text-sm font-semibold text-ivory transition hover:bg-wine">
+                  {primaryCta.label} <ArrowUpRight className="h-4 w-4" />
+                </Link>
+              </MagneticButton>
+            </div>
+            <div className="hero-cta">
+              <MagneticButton className="inline-block">
+                <Link href={secondaryCta.href} className="flex items-center gap-2 rounded-full bg-ivory px-6 py-3 text-sm font-semibold text-charcoal transition hover:bg-champagne">
+                  {secondaryCta.label} <ArrowUpRight className="h-4 w-4" />
+                </Link>
+              </MagneticButton>
+            </div>
           </div>
           {extra}
         </div>

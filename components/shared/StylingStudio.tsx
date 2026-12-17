@@ -6,6 +6,7 @@ import { motion } from "framer-motion";
 import { ChevronLeft, ChevronRight, Heart, Plus } from "lucide-react";
 import { SectionHeading } from "./SectionHeading";
 import { ScrollReveal } from "./ScrollReveal";
+import { MagneticButton } from "./MagneticButton";
 import { useCartStore } from "@/state/cartStore";
 import { useWishlistStore } from "@/state/wishlistStore";
 import { useUiStore } from "@/state/uiStore";
@@ -74,9 +75,10 @@ export function StylingStudio({ config, looks }: { config: CategoryConfig; looks
                         opacity: distance === 0 ? 1 : Math.max(0.35, 1 - distance * 0.35),
                       }}
                       transition={{ duration: 0.3 }}
-                      className="relative aspect-[3/4.3] overflow-hidden rounded-xl shadow-md"
+                      className="relative aspect-[3/4.3]"
+                      style={{ filter: "drop-shadow(0 18px 16px rgba(28,27,25,0.18))" }}
                     >
-                      <Image src={l.image} alt={l.title} fill sizes="240px" draggable={false} className="object-cover" />
+                      <Image src={l.image} alt={l.title} fill sizes="240px" draggable={false} className="object-contain" />
                     </motion.div>
                   </button>
                 );
@@ -144,12 +146,14 @@ export function StylingStudio({ config, looks }: { config: CategoryConfig; looks
                 <span className="text-muted">Look total</span>
                 <span className="font-semibold text-charcoal">{formatInr(total)}</span>
               </div>
-              <button
-                onClick={() => look.items.forEach((it) => addToCart(it.product))}
-                className="mt-4 w-full rounded-full bg-maroon py-3 text-sm font-semibold text-ivory hover:bg-wine"
-              >
-                Add full look to bag
-              </button>
+              <MagneticButton as="div" strength={0.12} className="mt-4 block">
+                <button
+                  onClick={() => look.items.forEach((it) => addToCart(it.product))}
+                  className="w-full rounded-full bg-maroon py-3 text-sm font-semibold text-ivory hover:bg-wine"
+                >
+                  Add full look to bag
+                </button>
+              </MagneticButton>
               <button
                 onClick={() => openQuickView({ category: config.key, slug: look.items[0].product.slug })}
                 className="mt-2 w-full py-2 text-center text-xs font-medium uppercase tracking-wide text-muted hover:text-charcoal"

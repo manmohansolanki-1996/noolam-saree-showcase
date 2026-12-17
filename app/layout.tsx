@@ -8,6 +8,7 @@ import { SearchDialog } from "@/components/global/SearchDialog";
 import { QuickViewModal } from "@/components/shared/QuickViewModal";
 import { StoreHydrator } from "@/components/global/StoreHydrator";
 import { SmoothScrollProvider } from "@/components/global/SmoothScrollProvider";
+import { EntrySplash } from "@/components/global/EntrySplash";
 
 const playfair = Playfair_Display({
   variable: "--font-playfair",
@@ -41,6 +42,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={`${playfair.variable} ${manrope.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col bg-ivory text-charcoal">
         <StoreHydrator />
+        <EntrySplash />
         <SmoothScrollProvider>
           <Header />
           <main className="flex-1">{children}</main>

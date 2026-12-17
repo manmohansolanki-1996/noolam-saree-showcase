@@ -26,7 +26,10 @@ export function ProductCard({
       <button
         type="button"
         onClick={() => openQuickView({ category: product.category, slug: product.slug })}
-        className="relative aspect-[3/4] w-full overflow-hidden rounded-xl bg-champagne/30 text-left"
+        className={cx(
+          "relative aspect-[3/4] w-full overflow-hidden rounded-xl text-left",
+          product.isCutout ? "bg-ivory" : "bg-champagne/30"
+        )}
       >
         <Image
           src={product.image}
@@ -34,7 +37,11 @@ export function ProductCard({
           fill
           priority={priority}
           sizes="(min-width: 1024px) 23vw, (min-width: 640px) 45vw, 90vw"
-          className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+          className={cx(
+            "transition-transform duration-500 ease-out group-hover:scale-105",
+            product.isCutout ? "object-contain p-6" : "object-cover"
+          )}
+          style={product.isCutout ? { filter: "drop-shadow(0 14px 12px rgba(28,27,25,0.16))" } : undefined}
         />
         {product.isNew && (
           <span className="absolute left-3 top-3 rounded-full bg-ivory/90 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-charcoal">

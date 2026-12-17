@@ -43,10 +43,15 @@ assert(wishlistCount >= 1, `wishlist page shows at least 1 saved item (got ${wis
 
 // 5. Search dialog
 await page.goto("http://localhost:3000/", { waitUntil: "networkidle" });
+const enterGate = page.getByRole("button", { name: "Enter" });
+if (await enterGate.isVisible().catch(() => false)) {
+  await enterGate.click();
+  await page.waitForTimeout(1000); // let the splash's exit transition finish
+}
 await page.click('button[aria-label="Search"]');
 await page.fill("input[placeholder*=Search]", "sherwani");
 await page.waitForTimeout(400);
-const resultsText = await page.locator('[role="dialog"]').innerText();
+const resultsText = await page.getByRole("dialog", { name: "Search" }).innerText();
 assert(/sherwani/i.test(resultsText), "search for 'sherwani' returns a matching result");
 await page.keyboard.press("Escape");
 

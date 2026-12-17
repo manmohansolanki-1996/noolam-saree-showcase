@@ -44,8 +44,18 @@ export function ProductDetail({ product }: { product: Product }) {
         </nav>
 
         <div className="mt-6 grid grid-cols-1 gap-10 lg:grid-cols-2">
-          <div className="relative aspect-[3/4] overflow-hidden rounded-2xl bg-champagne/30">
-            {product.image && <Image src={product.image} alt={product.name} fill sizes="600px" priority className="object-cover" />}
+          <div className={cx("relative aspect-[3/4] overflow-hidden rounded-2xl", product.isCutout ? "bg-ivory" : "bg-champagne/30")}>
+            {product.image && (
+              <Image
+                src={product.image}
+                alt={product.name}
+                fill
+                sizes="600px"
+                priority
+                className={product.isCutout ? "object-contain p-8" : "object-cover"}
+                style={product.isCutout ? { filter: "drop-shadow(0 22px 20px rgba(28,27,25,0.18))" } : undefined}
+              />
+            )}
           </div>
 
           <div>

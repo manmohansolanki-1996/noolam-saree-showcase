@@ -7,6 +7,7 @@ import { SectionHeading } from "./SectionHeading";
 import { ScrollReveal } from "./ScrollReveal";
 import { useUiStore } from "@/state/uiStore";
 import { formatInr, cx } from "@/lib/format";
+import { useDragScroll } from "@/lib/useDragScroll";
 import type { CategoryConfig, Product } from "@/lib/types";
 
 function HangerIcon() {
@@ -23,6 +24,7 @@ export function WardrobeRail({ config, products }: { config: CategoryConfig; pro
   const [filter, setFilter] = useState("all");
   const openQuickView = useUiStore((s) => s.openQuickView);
   const [hovered, setHovered] = useState<string | null>(null);
+  const { ref: railRef, dragHandlers } = useDragScroll<HTMLDivElement>();
 
   const counts = useMemo(() => {
     const map: Record<string, number> = { all: products.length };
@@ -70,7 +72,11 @@ export function WardrobeRail({ config, products }: { config: CategoryConfig; pro
           <span className="absolute left-4 top-[18px] hidden h-3 w-3 rounded-full bg-muted/60 sm:block" />
           <span className="absolute right-4 top-[18px] hidden h-3 w-3 rounded-full bg-muted/60 sm:block" />
 
-          <div className="flex flex-wrap items-start justify-center gap-x-2 gap-y-10 overflow-x-auto px-2 pt-2 no-scrollbar sm:flex-nowrap sm:justify-start sm:gap-x-4">
+          <div
+            ref={railRef}
+            {...dragHandlers}
+            className="flex flex-wrap items-start justify-center gap-x-2 gap-y-10 overflow-x-auto px-2 pt-2 no-scrollbar sm:flex-nowrap sm:justify-start sm:gap-x-4"
+          >
             <AnimatePresence mode="popLayout">
               {filtered.map((product) => {
                 const isHovered = hovered === product.id;
@@ -92,9 +98,10 @@ export function WardrobeRail({ config, products }: { config: CategoryConfig; pro
                     <motion.div
                       animate={{ y: isHovered ? -10 : 0 }}
                       transition={{ duration: 0.25 }}
-                      className="relative -mt-1 aspect-[3/4.4] w-full overflow-hidden rounded-md shadow-sm"
+                      className="relative -mt-1 aspect-[3/4.4] w-full"
+                      style={{ filter: "drop-shadow(0 10px 10px rgba(28,27,25,0.15))" }}
                     >
-                      <Image src={product.image} alt={product.name} fill sizes="140px" className="object-cover" />
+                      <Image src={product.image} alt={product.name} fill sizes="140px" className="object-contain" />
                     </motion.div>
                     <p
                       className={cx(

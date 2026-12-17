@@ -99,9 +99,15 @@ export function QuickViewModal() {
               </button>
             )}
 
-            <div className="relative aspect-[3/4] sm:aspect-auto">
+            <div className={cx("relative aspect-[3/4] sm:aspect-auto", product.isCutout ? "bg-ivory" : "")}>
               {product.image ? (
-                <Image src={product.image} alt={product.name} fill className="object-cover" />
+                <Image
+                  src={product.image}
+                  alt={product.name}
+                  fill
+                  className={product.isCutout ? "object-contain p-6" : "object-cover"}
+                  style={product.isCutout ? { filter: "drop-shadow(0 20px 18px rgba(28,27,25,0.18))" } : undefined}
+                />
               ) : (
                 <div className="flex h-full items-center justify-center bg-champagne/40 text-muted">No image</div>
               )}

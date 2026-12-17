@@ -13,6 +13,7 @@ import { useCartStore } from "@/state/cartStore";
 import { useWishlistStore } from "@/state/wishlistStore";
 import { formatInr, cx } from "@/lib/format";
 import { getFanCardProducts } from "@/lib/catalog";
+import { useDragScroll } from "@/lib/useDragScroll";
 import type { CategoryConfig, FanCard } from "@/lib/types";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
@@ -109,6 +110,7 @@ function TiltCard({
 export function FanCardDiscovery({ config, cards }: { config: CategoryConfig; cards: FanCard[] }) {
   const products = getFanCardProducts(config.key);
   const rowRef = useRef<HTMLDivElement>(null);
+  const { dragHandlers } = useDragScroll(rowRef);
   // cards.length is fixed for the life of this component, so each slot's ref callback populates
   // this array exactly once per mount — no render-phase reset needed (refs must not be written
   // during render).
@@ -156,7 +158,11 @@ export function FanCardDiscovery({ config, cards }: { config: CategoryConfig; ca
         <ScrollReveal>
           <SectionHeading title={config.fanTitle} support={config.fanHint} />
         </ScrollReveal>
-        <div ref={rowRef} className="mt-16 flex items-end justify-center gap-3 overflow-x-auto no-scrollbar px-4 pb-10 sm:gap-1 sm:px-0">
+        <div
+          ref={rowRef}
+          {...dragHandlers}
+          className="mt-16 flex items-end justify-center gap-3 overflow-x-auto no-scrollbar px-4 pb-10 sm:gap-1 sm:px-0"
+        >
           {cards.map((card, i) => (
             <TiltCard
               key={card.slug}

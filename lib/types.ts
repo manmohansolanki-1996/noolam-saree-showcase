@@ -23,6 +23,8 @@ export interface Product {
   includedItems?: string[];
   isNew?: boolean;
   isFeatured?: boolean;
+  /** Image is a background-removed transparent PNG cutout, not a full photographic frame. */
+  isCutout?: boolean;
   tags: string[];
 }
 
