@@ -12,7 +12,6 @@ await page.waitForTimeout(600);
 
 async function snapshot(label) {
   const data = await page.evaluate(() => {
-    const content = document.querySelector('[style*="will-change: transform"]');
     const y = window.scrollY;
     return { y, bodyHeight: document.body.scrollHeight };
   });

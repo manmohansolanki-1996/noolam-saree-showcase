@@ -46,7 +46,7 @@ export default function PoliciesPage() {
     <div className="mx-auto max-w-3xl px-6 py-20">
       <h1 className="font-display text-4xl text-charcoal">Policies</h1>
       <p className="mt-3 text-sm text-muted">
-        This page outlines demo policy content. Replace each section with your store's real, verified policies before
+        This page outlines demo policy content. Replace each section with your store&rsquo;s real, verified policies before
         launch.
       </p>
 

@@ -6,7 +6,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Heart, Menu, Search, ShoppingBag, X } from "lucide-react";
 import { cx } from "@/lib/format";
-import { CATEGORY_CONFIG, CATEGORY_KEYS } from "@/lib/categoryConfig";
+import { CATEGORY_CONFIG, CATEGORY_KEYS, isCategoryKey } from "@/lib/categoryConfig";
 import { getArchiveCards } from "@/lib/catalog";
 import { useCartStore } from "@/state/cartStore";
 import { useWishlistStore } from "@/state/wishlistStore";
@@ -185,8 +185,8 @@ export function Header() {
 }
 
 function MegaMenuContent({ categoryKey, onNavigate }: { categoryKey: string; onNavigate: () => void }) {
-  if (!CATEGORY_KEYS.includes(categoryKey as any)) return null;
-  const key = categoryKey as (typeof CATEGORY_KEYS)[number];
+  if (!isCategoryKey(categoryKey)) return null;
+  const key = categoryKey;
   const config = CATEGORY_CONFIG[key];
   const archive = getArchiveCards(key).slice(0, 1)[0];
 

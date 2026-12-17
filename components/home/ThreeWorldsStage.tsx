@@ -9,9 +9,9 @@ const ThreeWorldsScene3D = dynamic(() => import("./ThreeWorldsScene3D"), { ssr: 
 export function ThreeWorldsStage() {
   const rich3D = useRich3DAllowed();
 
-  // While we haven't determined capability yet (first client tick), render the
-  // always-correct static fallback so there's no flash of missing content.
-  if (rich3D === null || rich3D === false) {
+  // During SSR and the first client render this is false (matching the server), so there's no
+  // flash of missing content; it flips to the real value immediately after hydration.
+  if (!rich3D) {
     return <ThreeWorldsFallback />;
   }
 

@@ -8,8 +8,6 @@ import { SectionHeading } from "./SectionHeading";
 import { ScrollReveal } from "./ScrollReveal";
 import type { CategoryConfig, Reel } from "@/lib/types";
 
-const ROTATIONS = [-18, -10, 0, 10, 18];
-
 export function MuseReels({ config, reels }: { config: CategoryConfig; reels: Reel[] }) {
   const [active, setActive] = useState(2);
   const [viewer, setViewer] = useState(false);
@@ -28,7 +26,6 @@ export function MuseReels({ config, reels }: { config: CategoryConfig; reels: Re
         <div className="relative mt-16 flex h-[420px] items-center justify-center" style={{ perspective: 1200 }}>
           {reels.map((reel, i) => {
             const distance = i - active;
-            const rotation = ROTATIONS[Math.max(0, Math.min(ROTATIONS.length - 1, i - active + 2))] ?? distance * 10;
             return (
               <motion.button
                 key={reel.slug}

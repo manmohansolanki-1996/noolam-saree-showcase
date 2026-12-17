@@ -1,23 +1,76 @@
 import catalogJson from "@/content/catalog.json";
 import type { ArchiveCard, CategoryKey, FanCard, Look, Product, Reel } from "./types";
 
-type RawItem = Record<string, any>;
+interface RawHero {
+  garment: string;
+  setting: string;
+  mood: string;
+}
+interface RawArchiveItem {
+  slug: string;
+  title: string;
+  garment: string;
+  setting: string;
+}
+interface RawStudioItem {
+  slug: string;
+  title: string;
+  price: number;
+  garment: string;
+  accessories: string[];
+}
+interface RawFanCardItem {
+  slug: string;
+  title: string;
+  price: number;
+  colorHex: string;
+  garment: string;
+}
+interface RawRailItem {
+  slug: string;
+  name: string;
+  type: string;
+  price: number;
+  garment: string;
+}
+interface RawMuseItem {
+  slug: string;
+  garment: string;
+}
+interface RawReelItem {
+  slug: string;
+  title: string;
+  duration: string;
+  location: string;
+  garment: string;
+}
+interface RawOccasionItem {
+  slug: string;
+  name: string;
+  price: number;
+  fabricNote: string;
+  garment: string;
+}
+interface RawCampaignItem extends RawHero {
+  slug: string;
+}
+
 type RawCategory = {
-  hero: RawItem;
-  archive: RawItem[];
-  studio: RawItem[];
-  fanCards: RawItem[];
-  rail: RawItem[];
-  museLifestyle: RawItem[];
-  reels: RawItem[];
-  occasion: RawItem[];
+  hero: RawHero;
+  archive: RawArchiveItem[];
+  studio: RawStudioItem[];
+  fanCards: RawFanCardItem[];
+  rail: RawRailItem[];
+  museLifestyle: RawMuseItem[];
+  reels: RawReelItem[];
+  occasion: RawOccasionItem[];
 };
 
 const catalog = catalogJson as unknown as {
   women: RawCategory;
   men: RawCategory;
   kids: RawCategory;
-  homepage: { familyEdit: RawItem; brandStory: RawItem };
+  homepage: { familyEdit: RawCampaignItem; brandStory: RawCampaignItem };
 };
 
 const RAIL_COLLECTION_NAME: Record<CategoryKey, string> = {
@@ -84,7 +137,7 @@ function accessoryPrice(category: CategoryKey, label: string): number {
   return Math.round((base + n) / 50) * 50;
 }
 
-function railProduct(category: CategoryKey, item: RawItem): Product {
+function railProduct(category: CategoryKey, item: RawRailItem): Product {
   return {
     id: `${category}:rail:${item.slug}`,
     slug: `${category}-${item.slug}`,
@@ -101,7 +154,7 @@ function railProduct(category: CategoryKey, item: RawItem): Product {
   };
 }
 
-function fanCardProduct(category: CategoryKey, item: RawItem): Product {
+function fanCardProduct(category: CategoryKey, item: RawFanCardItem): Product {
   return {
     id: `${category}:fan:${item.slug}`,
     slug: `${category}-${item.slug}`,
@@ -119,7 +172,7 @@ function fanCardProduct(category: CategoryKey, item: RawItem): Product {
   };
 }
 
-function occasionProduct(category: CategoryKey, item: RawItem): Product {
+function occasionProduct(category: CategoryKey, item: RawOccasionItem): Product {
   return {
     id: `${category}:occasion:${item.slug}`,
     slug: `${category}-${item.slug}`,
@@ -137,7 +190,7 @@ function occasionProduct(category: CategoryKey, item: RawItem): Product {
   };
 }
 
-function studioMainProduct(category: CategoryKey, item: RawItem): Product {
+function studioMainProduct(category: CategoryKey, item: RawStudioItem): Product {
   return {
     id: `${category}:studio:${item.slug}`,
     slug: `${category}-${item.slug}`,

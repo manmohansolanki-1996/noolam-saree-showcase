@@ -57,8 +57,10 @@ function ArchFrame({
 
 export function ArchCardGrid({ config, cards }: { config: CategoryConfig; cards: ArchiveCard[] }) {
   const stageRef = useRef<HTMLDivElement>(null);
+  // cards.length is fixed for the life of this component, so each slot's ref callback populates
+  // this array exactly once per mount — no render-phase reset needed (refs must not be written
+  // during render).
   const cardEls = useRef<HTMLDivElement[]>([]);
-  cardEls.current = [];
 
   useGSAP(
     () => {

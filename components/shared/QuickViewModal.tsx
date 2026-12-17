@@ -26,10 +26,15 @@ export function QuickViewModal() {
   const index = useMemo(() => list.findIndex((p) => p.slug === target?.slug), [list, target]);
   const product = index >= 0 ? list[index] : undefined;
 
-  useEffect(() => {
+  // Reset the local size/added-to-bag state whenever the displayed product changes. Adjusting
+  // state directly during render (rather than in an effect) avoids an extra render pass — see
+  // https://react.dev/learn/you-might-not-need-an-effect#adjusting-some-state-when-a-prop-changes
+  const [lastProductId, setLastProductId] = useState(product?.id);
+  if (product?.id !== lastProductId) {
+    setLastProductId(product?.id);
     setSize(product?.sizes?.[0]);
     setAdded(false);
-  }, [product?.id]);
+  }
 
   useEffect(() => {
     if (!target) return;

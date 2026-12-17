@@ -13,7 +13,6 @@ await page.waitForTimeout(800);
 // Find the fan card section's offset by locating its heading text, then compute scroll positions around it.
 const el = await page.locator("text=Tilt a card").first();
 await el.scrollIntoViewIfNeeded();
-const box = await el.boundingBox();
 const baseY = await page.evaluate(() => window.scrollY);
 console.log("scrolled near fan section, y=", baseY);
 

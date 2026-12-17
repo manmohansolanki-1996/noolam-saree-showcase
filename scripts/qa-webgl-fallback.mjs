@@ -9,7 +9,7 @@ page.on("console", (m) => m.type() === "error" && errors.push(m.text()));
 // Disable WebGL before any page script runs.
 await page.addInitScript(() => {
   const orig = HTMLCanvasElement.prototype.getContext;
-  // @ts-ignore
+  // @ts-expect-error -- deliberately widening getContext's overloaded signature for this stub
   HTMLCanvasElement.prototype.getContext = function (type, ...args) {
     if (typeof type === "string" && type.toLowerCase().includes("webgl")) return null;
     return orig.call(this, type, ...args);

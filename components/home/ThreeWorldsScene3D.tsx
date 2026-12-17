@@ -3,6 +3,7 @@
 import { useMemo, useRef } from "react";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import { Image as DreiImage } from "@react-three/drei";
+import type { Group, Mesh, ShaderMaterial } from "three";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { useGSAP } from "@gsap/react";
@@ -16,8 +17,14 @@ gsap.registerPlugin(ScrollTrigger, useGSAP);
 const PANEL_X = [-3.2, 0, 3.2];
 const BASE_ROTATION = [-0.5, 0, 0.5];
 
+/** The custom shader material drei's <Image> builds internally, with its extra uniforms typed. */
+interface DreiImageMaterial extends ShaderMaterial {
+  opacity: number;
+  grayscale: number;
+}
+
 function Panel({ url, index, progressRef }: { url: string; index: number; progressRef: React.RefObject<number> }) {
-  const ref = useRef<any>(null);
+  const ref = useRef<Mesh>(null);
   const center = (index + 0.5) / 3;
 
   useFrame(() => {
@@ -33,9 +40,10 @@ function Panel({ url, index, progressRef }: { url: string; index: number; progre
     ref.current.rotation.y = BASE_ROTATION[index] * (1 - eased);
     const scale = 1 + eased * 0.55;
     ref.current.scale.set(scale, scale, 1);
-    if (ref.current.material) {
-      ref.current.material.opacity = 0.4 + eased * 0.6;
-      ref.current.material.grayscale = (1 - eased) * 0.6;
+    const material = ref.current.material as DreiImageMaterial | undefined;
+    if (material) {
+      material.opacity = 0.4 + eased * 0.6;
+      material.grayscale = (1 - eased) * 0.6;
     }
   });
 
@@ -43,7 +51,7 @@ function Panel({ url, index, progressRef }: { url: string; index: number; progre
 }
 
 function Scene({ progressRef }: { progressRef: React.RefObject<number> }) {
-  const groupRef = useRef<any>(null);
+  const groupRef = useRef<Group>(null);
   const { camera } = useThree();
 
   useFrame((state) => {

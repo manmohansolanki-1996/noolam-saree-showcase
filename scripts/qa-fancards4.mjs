@@ -7,11 +7,8 @@ await page.goto(url, { waitUntil: "networkidle" });
 await page.waitForTimeout(1200);
 
 const info = await page.evaluate(() => {
-  // @ts-ignore
-  const triggers = window.gsap?.core ? [] : [];
-  // ScrollTrigger is registered on the gsap plugin registry; access via global if exposed.
-  // Fallback: walk all ScrollTrigger instances via the ScrollTrigger class if window exposes it.
-  // Next.js bundles don't expose it globally by default, so instead read computed styles directly.
+  // Next.js bundles don't expose the gsap/ScrollTrigger globals by default, so read the
+  // resulting computed styles directly instead of introspecting ScrollTrigger instances.
   const cards = Array.from(document.querySelectorAll(".fan-card-wrapper"));
   return cards.map((el, i) => {
     const style = getComputedStyle(el);

@@ -17,7 +17,7 @@ export function BrandStory() {
           <p className="mt-4 max-w-md text-sm leading-relaxed text-muted">
             NOOLAM brings together Indian occasionwear for every generation under one roof — Women, Men and Kids, styled with
             the same eye for colour, proportion and detail. We work directly with our in-house design table to shape each
-            season's edit, so every piece feels considered rather than mass-produced.
+            season&rsquo;s edit, so every piece feels considered rather than mass-produced.
           </p>
           <p className="mt-4 text-xs text-muted">
             Specific fabric, weave and sourcing details are listed on each product page where available.

@@ -21,9 +21,14 @@ export function SearchDialog() {
   const recent = useSearchHistoryStore((s) => s.recent);
   const pushTerm = useSearchHistoryStore((s) => s.pushTerm);
 
-  useEffect(() => {
+  // Clear the query when the dialog closes. Adjusting state directly during render (rather than
+  // in an effect) avoids an extra render pass — see
+  // https://react.dev/learn/you-might-not-need-an-effect#adjusting-some-state-when-a-prop-changes
+  const [wasOpen, setWasOpen] = useState(open);
+  if (open !== wasOpen) {
+    setWasOpen(open);
     if (!open) setQuery("");
-  }, [open]);
+  }
 
   useEffect(() => {
     if (!open) return;

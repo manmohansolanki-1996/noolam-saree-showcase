@@ -23,8 +23,6 @@ for (const cat of ["women", "kids"]) {
 for (const cat of ["women", "men"]) {
   await page.goto(`http://localhost:3000/${cat}`, { waitUntil: "networkidle" });
   await page.waitForTimeout(800);
-  const playBtn = page.locator("button:has(svg)").filter({ has: page.locator("svg") }).first();
-  // Find the muse film play button by scrolling to that section's button with aria via text content search instead
   const museButton = await page.$$eval("button", (btns) => {
     const b = btns.find((el) => el.closest("section") && el.querySelector("img") && el.getAttribute("disabled") === null && el.className.includes("aspect-video"));
     return b ? true : false;

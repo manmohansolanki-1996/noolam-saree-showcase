@@ -31,9 +31,9 @@ export default function OurStoryPage() {
       <section className="mx-auto max-w-3xl px-6 pb-20 text-sm leading-relaxed text-muted">
         <p>
           Every NOOLAM season starts at the design table, not the factory floor. We think about the woman choosing a
-          Kanchipuram for her best friend's wedding, the man finding the right bandhgala for his own sangeet, and the
+          Kanchipuram for her best friend&rsquo;s wedding, the man finding the right bandhgala for his own sangeet, and the
           parents dressing a toddler for their very first festival — and we try to give all three the same quality of
-          imagery, storytelling and care online that they'd expect walking into a considered store.
+          imagery, storytelling and care online that they&rsquo;d expect walking into a considered store.
         </p>
         <p className="mt-4">
           This site is a design showcase: product names, prices and photography are demo content built to illustrate the

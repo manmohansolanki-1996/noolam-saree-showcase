@@ -14,7 +14,6 @@ await page.goto("http://localhost:3000/women", { waitUntil: "networkidle" });
 
 // 1. Quick view opens from a product card on the rail
 await page.getByRole("button", { name: /add to bag/i }).first().scrollIntoViewIfNeeded().catch(() => {});
-const railCard = page.locator("button:has(img)").first();
 await page.mouse.wheel(0, 4800);
 await page.waitForTimeout(500);
 

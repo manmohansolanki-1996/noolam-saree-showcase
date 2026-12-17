@@ -22,7 +22,7 @@ export function FamilyEdit() {
                 href={`/${key}`}
                 className="rounded-full bg-ivory/95 px-5 py-2.5 text-sm font-semibold text-charcoal hover:bg-ivory"
               >
-                Shop {CATEGORY_CONFIG[key].label}'s Look
+                Shop {CATEGORY_CONFIG[key].label}&rsquo;s Look
               </Link>
             ))}
           </div>

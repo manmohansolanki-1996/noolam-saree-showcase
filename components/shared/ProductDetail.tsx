@@ -65,7 +65,7 @@ export function ProductDetail({ product }: { product: Product }) {
             </div>
 
             <p className="mt-5 max-w-md text-sm leading-relaxed text-muted">
-              {product.name} from the {product.collection} edit — part of NOOLAM's {product.category} edit, considered for{" "}
+              {product.name} from the {product.collection} edit — part of NOOLAM&rsquo;s {product.category} edit, considered for{" "}
               {product.subcategory.toLowerCase()} occasions.
               {product.fabricNote ? ` ${product.fabricNote}.` : ""}
             </p>

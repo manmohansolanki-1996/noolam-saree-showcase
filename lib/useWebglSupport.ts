@@ -1,25 +1,45 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useSyncExternalStore } from "react";
+
+let cachedWebgl: boolean | null = null;
 
 function detectWebgl(): boolean {
+  if (cachedWebgl !== null) return cachedWebgl;
   try {
     const canvas = document.createElement("canvas");
-    return Boolean(canvas.getContext("webgl2") || canvas.getContext("webgl"));
+    cachedWebgl = Boolean(canvas.getContext("webgl2") || canvas.getContext("webgl"));
   } catch {
-    return false;
+    cachedWebgl = false;
   }
+  return cachedWebgl;
 }
 
-/** True once mounted on a desktop/tablet-width client that has WebGL and doesn't prefer reduced motion. */
-export function useRich3DAllowed(): boolean | null {
-  const [allowed, setAllowed] = useState<boolean | null>(null);
+const REDUCED_MOTION_QUERY = "(prefers-reduced-motion: reduce)";
+const WIDE_QUERY = "(min-width: 900px)";
 
-  useEffect(() => {
-    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const wide = window.matchMedia("(min-width: 900px)").matches;
-    setAllowed(!reduced && wide && detectWebgl());
-  }, []);
+function getSnapshot(): boolean {
+  const reduced = window.matchMedia(REDUCED_MOTION_QUERY).matches;
+  const wide = window.matchMedia(WIDE_QUERY).matches;
+  return !reduced && wide && detectWebgl();
+}
 
-  return allowed;
+function getServerSnapshot(): boolean {
+  return false;
+}
+
+function subscribe(callback: () => void): () => void {
+  const mqReduced = window.matchMedia(REDUCED_MOTION_QUERY);
+  const mqWide = window.matchMedia(WIDE_QUERY);
+  mqReduced.addEventListener("change", callback);
+  mqWide.addEventListener("change", callback);
+  return () => {
+    mqReduced.removeEventListener("change", callback);
+    mqWide.removeEventListener("change", callback);
+  };
+}
+
+/** True on a desktop/tablet-width client that has WebGL and doesn't prefer reduced motion. */
+export function useRich3DAllowed(): boolean {
+  return useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
 }

@@ -16,7 +16,6 @@ type RevealProps = {
   delay?: number;
   duration?: number;
   start?: string;
-  as?: "div" | "section";
 };
 
 export function ScrollReveal({
@@ -28,7 +27,6 @@ export function ScrollReveal({
   delay = 0,
   duration = 0.9,
   start = "top 85%",
-  as = "div",
 }: RevealProps) {
   const ref = useRef<HTMLDivElement>(null);
 
@@ -57,11 +55,10 @@ export function ScrollReveal({
     { scope: ref }
   );
 
-  const Comp = as;
   return (
-    <Comp ref={ref as any} className={className} style={{ willChange: "transform, opacity" }}>
+    <div ref={ref} className={className} style={{ willChange: "transform, opacity" }}>
       {children}
-    </Comp>
+    </div>
   );
 }
 
